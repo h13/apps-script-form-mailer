@@ -204,8 +204,8 @@ importers:
         specifier: 0.2.39
         version: 0.2.39(@swc/core@1.16.30)
       '@types/google-apps-script':
-        specifier: 2.0.18
-        version: 2.0.18
+        specifier: 2.0.19
+        version: 2.0.19
       '@types/jest':
         specifier: 30.0.0
         version: 30.0.0
@@ -1399,8 +1399,8 @@ packages:
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
-  '@types/google-apps-script@2.0.18':
-    resolution: {integrity: sha512-6AeHF9z5waNshMMgb+crW+EIRuwEOdSzwZOcjOkqbddH4t1sXRgeoCJcrgdsT564gekrsXDTDIevzDdvkTpi5w==}
+  '@types/google-apps-script@2.0.19':
+    resolution: {integrity: sha512-H6TarjIyNH9toktEQdqfj8fSySOTUS+jcH92fEijHsfKtjkgXauK8KaGbn7NzrV9fjpRDVVtGPpwEFUeIwLdyQ==}
 
   '@types/istanbul-lib-coverage@2.0.6':
     resolution: {integrity: sha512-2QF/t/auWm0lsy8XtKVPG19v3sSOQlJe/YHZgfjb/KBBHOGSV+J2q/S671rcq9uTBrLAXmZpqJiaQbMT+zNU1w==}
@@ -4573,7 +4573,7 @@ snapshots:
 
   '@types/estree@1.0.11': {}
 
-  '@types/google-apps-script@2.0.18': {}
+  '@types/google-apps-script@2.0.19': {}
 
   '@types/istanbul-lib-coverage@2.0.6': {}
 
